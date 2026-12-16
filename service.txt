@@ -1,0 +1,11 @@
+[Unit]
+Description=Simple /etc/nginx one-way sync to 10.0.0.25
+After=network.target
+
+[Service]
+ExecStart=/usr/local/bin/nginx-sync-simple.sh
+Restart=always
+User=root
+
+[Install]
+WantedBy=multi-user.target
